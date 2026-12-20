@@ -82,16 +82,16 @@ python3 plugins/redteam-kit/scripts/main.py example
 
 **Standalone.** The [30-second example](#try-it-in-30-seconds) includes the clone command. You can go straight to [Run a review](#run-a-review).
 
-**Claude Code plugin.** You need the Claude Code CLI. From the root of the checkout, register the marketplace and install the plugin.
+**Claude Code plugin.** You need the Claude Code CLI. Register the marketplace by repository name and install the plugin. From a local checkout, replace the repository name in the first line with `./`.
 
 ```sh
-claude plugin marketplace add ./
+claude plugin marketplace add dennis7676/redteam-kit
 claude plugin install redteam-kit@redteam-kit-catalog
 ```
 
 In a new session, enter `/redteam-kit:redteam-kit` and ask for a counter-review of your plan.
 
-Local checks covered unit tests on two Python versions, the example and validation of both manifests. With Claude Code 2.1.353, we registered the marketplace from a local checkout, installed the plugin and invoked the skill in a session to reproduce the example output. Remote cloning and marketplace registration from the public repository remain unverified, as does automatic integration with a live reviewer model.
+Local checks covered unit tests on two Python versions, the example and validation of both manifests. With Claude Code 2.1.353, we registered the marketplace from a local checkout, installed the plugin and invoked the skill in a session to reproduce the example output. After publication we also cloned the public repository, ran the example and tests from that clone, and registered the marketplace by repository name and installed the plugin. Automatic integration with a live reviewer model remains unverified.
 
 ## Run a review
 

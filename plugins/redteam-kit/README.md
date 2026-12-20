@@ -8,16 +8,16 @@ From a full checkout, see the [English guide](../../README.en.md), [한국어 �
 
 ## Install
 
-The plugin requires the Claude Code CLI. Register the marketplace and install the plugin from the checkout root.
+The plugin requires the Claude Code CLI. Register the marketplace by repository name and install the plugin. From a local checkout, replace the repository name in the first line with `./`.
 
 ```sh
-claude plugin marketplace add ./
+claude plugin marketplace add dennis7676/redteam-kit
 claude plugin install redteam-kit@redteam-kit-catalog
 ```
 
 Open a new session and enter `/redteam-kit:redteam-kit`.
 
-Local checks covered unit tests on two Python versions, the example and validation of both manifests. With Claude Code 2.1.353, we registered the marketplace from a local checkout, installed the plugin and invoked the skill in a session to reproduce the example output. Remote cloning and marketplace registration from the public repository remain unverified, as does automatic integration with a live reviewer model.
+Local checks covered unit tests on two Python versions, the example and validation of both manifests. With Claude Code 2.1.353, we registered the marketplace from a local checkout, installed the plugin and invoked the skill in a session to reproduce the example output. After publication we also cloned the public repository, ran the example and tests from that clone, and registered the marketplace by repository name and installed the plugin. Automatic integration with a live reviewer model remains unverified.
 
 ## Update
 
