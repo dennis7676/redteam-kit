@@ -1,0 +1,9 @@
+{
+  "name": "redteam-kit",
+  "version": "1.0.0",
+  "description": "Get a structured counter-review from another vendor's model before you ship a plan, a brief, or a result.",
+  "license": "MIT",
+  "author": {
+    "name": "dennis7676"
+  }
+}

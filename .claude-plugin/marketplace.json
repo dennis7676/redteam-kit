@@ -1,0 +1,14 @@
+{
+  "name": "redteam-kit-catalog",
+  "owner": {
+    "name": "dennis7676"
+  },
+  "description": "Get a structured counter-review from another vendor's model before you ship a plan, a brief, or a result.",
+  "plugins": [
+    {
+      "name": "redteam-kit",
+      "source": "./plugins/redteam-kit",
+      "description": "Get a structured counter-review from another vendor's model before you ship a plan, a brief, or a result."
+    }
+  ]
+}

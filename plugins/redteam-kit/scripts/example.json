@@ -1,0 +1,84 @@
+{
+  "files": {
+    "plan.md": "Export replaces the original.\nShow a badge and a dialog.\n",
+    "goal.md": "Keep the original.\n"
+  },
+  "intro": "I recommend exporting a copy.",
+  "rows": [
+    [
+      "R-01",
+      "Export",
+      "Data loss",
+      "goal.md:1 \"Keep the original.\"",
+      "Save a copy",
+      "Original stays intact",
+      "High"
+    ],
+    [
+      "I-01",
+      "Filename",
+      "Add a suffix",
+      "Distinguish copies"
+    ],
+    [
+      "N-01",
+      "Badge",
+      "Keep visible progress"
+    ],
+    [
+      "P-01",
+      "Dialog",
+      "plan.md:2 duplicates the badge",
+      "Less detail",
+      "Drop it"
+    ],
+    [
+      "T-01",
+      "Speed vs confirmation",
+      "Silent copy or prompt",
+      "Silent copy protects the original"
+    ]
+  ],
+  "decisions": [
+    [
+      "Adopt",
+      "-",
+      "Document match",
+      "Line 1 requires preservation",
+      "plan.md:1",
+      "-",
+      "-",
+      "-"
+    ],
+    [
+      "Adopt",
+      "-",
+      "-",
+      "Avoid collisions",
+      "plan.md:1",
+      "-",
+      "-",
+      "-"
+    ],
+    [
+      "Reject",
+      "R4",
+      "-",
+      "Outside export scope",
+      "-",
+      "-",
+      "-",
+      "-"
+    ],
+    [
+      "Adopt",
+      "-",
+      "-",
+      "Keep both files",
+      "plan.md:1",
+      "-",
+      "-",
+      "-"
+    ]
+  ]
+}

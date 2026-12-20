@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "directory": ".",
+  "language": "en",
+  "author_vendor": "anthropic",
+  "reviewers": [
+    {
+      "name": "openai",
+      "vendor": "openai",
+      "command": ""
+    },
+    {
+      "name": "google",
+      "vendor": "google",
+      "command": ""
+    }
+  ],
+  "ledger": "",
+  "max_brief_kb": 40
+}
